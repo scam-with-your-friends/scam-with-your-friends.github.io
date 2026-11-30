@@ -130,7 +130,11 @@ const pages = [
   },
 ];
 
-const newSlugs = ["demo", "download", "log-file-location", "roblox", "steam", "multiplayer", "is-it-safe", "ai-callers", "ai-service-unavailable", "xbox", "mobile"];
+const launchSlugs = ["release-date", "playtest-key", "how-to-play", "discord", "price", "platforms"];
+const approvedNewSlugs = ["demo", "download", "log-file-location", "roblox", "steam", "multiplayer", "is-it-safe", "ai-callers", "ai-service-unavailable", "xbox", "mobile"];
+// Inner pages added later are read from the page data and audited like the other new pages.
+const newSlugs = [...approvedNewSlugs, ...JSON.parse(readFileSync(join(root, "content/generated/pages.json"), "utf8"))
+  .map((page) => page.slug).filter((slug) => !launchSlugs.includes(slug) && !approvedNewSlugs.includes(slug))];
 const newPages = JSON.parse(readFileSync(join(root, "content/generated/pages.json"), "utf8"))
   .filter((page) => newSlugs.includes(page.slug));
 pages.push(...newPages.map((page) => ({

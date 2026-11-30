@@ -529,7 +529,9 @@
     "relatedSlugs": [
       "platforms",
       "discord",
-      "release-date"
+      "release-date",
+      "ps5",
+      "mods"
     ],
     "lastReviewed": "2026-10-03"
   },
@@ -1034,7 +1036,8 @@
     "relatedSlugs": [
       "how-to-play",
       "release-date",
-      "price"
+      "price",
+      "ps5"
     ],
     "lastReviewed": "2026-10-21"
   },
@@ -1682,7 +1685,9 @@
     "relatedSlugs": [
       "how-to-play",
       "playtest-key",
-      "platforms"
+      "platforms",
+      "ps5",
+      "mods"
     ]
   },
   {
@@ -2462,7 +2467,8 @@
       "how-to-play",
       "playtest-key",
       "steam",
-      "discord"
+      "discord",
+      "mods"
     ]
   },
   {
@@ -3521,5 +3527,227 @@
       "xbox"
     ],
     "lastReviewed": "2026-11-02"
+  },
+  {
+    "enabled": true,
+    "slug": "ps5",
+    "pageType": "guide",
+    "navLabel": "PS5",
+    "title": "Is Scam With Your Friends on PS5? PlayStation Status",
+    "description": "Is Scam With Your Friends on PS5? See the current PlayStation status, why Steam controller support is not a console release, and the Roblox version.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Is Scam With Your Friends on PS5? PlayStation Status",
+      "lead": "A Scam With Your Friends PS5 release has not been announced, and the game has no PlayStation Store listing. The Steam edition is for Windows PCs, while the official Roblox experience is a separate version. Steam lists full controller support, but that describes how you can control the PC game, not which consoles can run it. To check a claim about console availability, look for a PlayStation listing for the same game or an announcement from its publisher. The table and checks below explain what each listing tells you before you buy or download anything.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "there-is-no-native-ps5-release",
+        "heading": "There Is No Native PS5 Release",
+        "intro": "If PS5 is your only device, don't buy the Steam edition expecting to install it on your console. Use this comparison to make sure you and your friends are looking at the same edition.",
+        "paragraphs": [
+          "See the platforms guide for the full list of supported and unannounced platforms."
+        ],
+        "bullets": [
+          "PlayStation 5 has no announced native release of Scam With Your Friends.",
+          "Steam lists the game for Windows PCs.",
+          "Roblox hosts a separate official experience under the same name."
+        ],
+        "table": {
+          "caption": "Scam With Your Friends Ps5 at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "There Is No Native PS5 Release",
+              "If PS5 is your only device, don't buy the Steam edition expecting to install it on your console."
+            ],
+            [
+              "Steam Controller Support Applies to the Windows Game",
+              "On the Steam page for Scam With Your Friends, “Full controller support” appears in the feature list."
+            ],
+            [
+              "The Official Roblox Experience Is a Separate Version",
+              "On Roblox, look for Scam With Your Friends!™ [OFFICIAL] and check that Jatater Worldwide is listed as the creator."
+            ],
+            [
+              "What Would Confirm a Future PS5 Release",
+              "The lack of an announcement today does not rule out a future PS5 port."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "steam-controller-support-applies-to-the-windows-game",
+        "heading": "Steam Controller Support Applies to the Windows Game",
+        "intro": "On the Steam page for Scam With Your Friends, “Full controller support” appears in the feature list. It describes gamepad input for the Steam edition. To see what the game actually runs on, look at System Requirements instead: that’s where Steam lists Windows as the operating system. A controller is something you connect to the PC, not a way to install the Steam game on your console.",
+        "paragraphs": [
+          "Steam’s general label doesn’t tell you whether your particular controller model is supported or which of its features the game uses. If you already have the Windows game and a controller, check whether Steam recognizes it first, then launch the game and try navigating the menus and using the controls you need. Steam recognizing the controller is a useful first check, but it doesn’t tell you how the game itself responds. If you’re buying a controller specifically for this game, check for support for that exact model before spending money."
+        ]
+      },
+      {
+        "id": "the-official-roblox-experience-is-a-separate-version",
+        "heading": "The Official Roblox Experience Is a Separate Version",
+        "intro": "On Roblox, look for Scam With Your Friends!™ [OFFICIAL] and check that Jatater Worldwide is listed as the creator. The Roblox guide can help you tell that entry apart from similarly named results. Finding it on Roblox does not mean the Windows Steam game runs on PS5.",
+        "paragraphs": [
+          "If you want to try the Roblox version on PS5, open Roblox on your console and see whether that specific experience can be joined. A listing you can view in a browser is not the same as an experience you can launch on your device."
+        ],
+        "bullets": [
+          "If you want to play with friends, make sure everyone is looking at the same edition and check the features in that version rather than relying on Steam’s feature list.",
+          "Before buying anything, check which edition the purchase is for and what it unlocks there.",
+          "If you switch editions, do not count on your progress carrying over. Check what transfers before deciding where to start."
+        ]
+      },
+      {
+        "id": "what-would-confirm-a-future-ps5-release",
+        "heading": "What Would Confirm a Future PS5 Release",
+        "intro": "The lack of an announcement today does not rule out a future PS5 port. If you see a claim that Scam With Your Friends is coming to PS5, check whether it means the publisher has announced a port or that the game is already available to play. Those are two different claims.",
+        "paragraphs": [
+          "The lack of an announcement today does not rule out a future PS5 port. If you see a claim that Scam With Your Friends is coming to PS5, check whether it means the publisher has announced a port or that the game is already available to play. Those are two different claims."
+        ],
+        "bullets": [
+          "Find the original announcement from the publisher. It should name both Scam With Your Friends and PS5. If a headline says PS5 but the announcement only says “consoles,” the announcement does not confirm a PS5 version. Even if it names PS5 and gives a release date, that tells you when the publisher plans to launch the game, not whether you can play it today.",
+          "Open the full PlayStation Store listing rather than relying on a search result or screenshot. Match the title and publisher, then check that the listing specifically identifies a PS5 edition. A wishlist or preorder is not the same as immediate access. If you want to play now, check whether the store offers the PS5 game for immediate purchase or download."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Scam With Your Friends on PS5?",
+        "answer": "No. The Windows edition is available through Steam, and the publisher also has a separate Roblox experience. Neither is a native PlayStation edition. For the status of PS4 or other devices, see the platforms guide before choosing where to play."
+      },
+      {
+        "question": "Has a PS5 release date been announced for Scam With Your Friends?",
+        "answer": "There is no announced PlayStation release date. Any Early Access timing you see on Steam is for the Windows edition and does not give PS5 players a launch window. The lack of a date does not mean a console version has been ruled out."
+      },
+      {
+        "question": "Does Steam controller support mean Scam With Your Friends is playable on PS5?",
+        "answer": "No. The controller label describes a way to play the Steam edition on a compatible PC. It does not tell you whether a particular controller model or feature is supported, and it does not make a Steam copy installable on a PlayStation."
+      }
+    ],
+    "relatedSlugs": [
+      "platforms",
+      "how-to-play",
+      "log-file-location"
+    ],
+    "lastReviewed": "2026-11-30",
+    "keywords": [
+      "scam with your friends ps5"
+    ]
+  },
+  {
+    "enabled": true,
+    "slug": "mods",
+    "pageType": "guide",
+    "navLabel": "Mods",
+    "title": "Scam With Your Friends Mods: Steam Workshop & Thai Mod",
+    "description": "How Scam With Your Friends mods work on Steam Workshop, what to check before trying a Thai translation mod, and how to fix problems after installing one.",
+    "navVisible": true,
+    "hero": {
+      "heading": "Scam With Your Friends Mods: Steam Workshop & Thai Translation",
+      "lead": "If you searched for “scam with your friends mod ไทย,” start with the Windows game’s Steam Workshop: Steam lists Workshop support, but that does not confirm a Thai translation mod. A Thai-language post or video can describe the game without translating anything in it. If you find a candidate Workshop item, check whether it names the Steam edition and says what it translates, such as menus or subtitles. The comparison below separates Workshop items from base-game downloads, and the checklist shows what to check before trying a language mod.",
+      "eyebrow": "Guide"
+    },
+    "sections": [
+      {
+        "id": "steam-lists-workshop-support-not-a-specific-thai-mod",
+        "heading": "Steam Lists Workshop Support, Not a Specific Thai Mod",
+        "intro": "Steam’s Workshop feature means the game supports user-submitted Workshop content; it does not confirm that a Thai translation is available. Before trying a candidate item, check its listing for three details:",
+        "paragraphs": [
+          "A suitable listing should name Scam With Your Friends and the Steam edition, describe exactly what it changes, and state any version requirements the author provides. Look for a clear mention of translated menus, subtitles, or other in-game text; a Thai title or description alone does not establish that the game itself is translated.",
+          "No specific Thai translation mod is confirmed here. Treat a post or video that discusses the game in Thai as commentary unless it identifies a Workshop item and explains what language content that item changes."
+        ],
+        "bullets": [
+          "Confirm the listing names Scam With Your Friends for Steam.",
+          "Check which text or game elements the item changes.",
+          "Review any version requirements stated by the author."
+        ],
+        "table": {
+          "caption": "Scam With Your Friends Mod ไทย at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Steam Lists Workshop Support, Not a Specific Thai Mod",
+              "Steam’s Workshop feature means the game supports user-submitted Workshop content; it does not confirm that a Thai translation is available."
+            ],
+            [
+              "Check That the Listing Is for Steam, Not Roblox",
+              "Scam With Your Friends on Steam for Windows and the Roblox experience are separate editions."
+            ],
+            [
+              "Install the Base Game Separately Through Steam",
+              "Install the official Scam With Your Friends base game from your Steam library."
+            ],
+            [
+              "Start With the Unmodified Game if Something Breaks",
+              "If something goes wrong after you try a language mod, repeat the same action in the unmodified Steam game before blaming the translation."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "check-that-the-listing-is-for-steam-not-roblox",
+        "heading": "Check That the Listing Is for Steam, Not Roblox",
+        "intro": "Scam With Your Friends on Steam for Windows and the Roblox experience are separate editions. If a post uses the game name without naming the platform, check where its description sends you or which app the video opens. A Windows recording alone does not settle the question: someone can also play Roblox on a Windows PC.",
+        "paragraphs": [
+          "If the title says “PC” but the instructions tell you to open the experience in Roblox, follow the instructions only for Roblox. See the Roblox guide for the full platform comparison."
+        ],
+        "bullets": [
+          "For the Windows Steam edition, look for a listing that explicitly names the Steam game or appears in that game's Workshop. A shared title is not enough to establish compatibility.",
+          "For the Roblox experience, treat a Thai-language video or post that shows the game opening in Roblox as a guide to that edition. It is not a set of instructions for adding Thai text to the Steam game."
+        ]
+      },
+      {
+        "id": "install-the-base-game-separately-through-steam",
+        "heading": "Install the Base Game Separately Through Steam",
+        "intro": "Install the official Scam With Your Friends base game from your Steam library. Keep that installation separate from any decision about a Thai-language add-on. When reviewing a download offer, first establish whether it provides files intended to modify an existing Steam installation or offers a complete copy of the game.",
+        "paragraphs": [
+          "Read the download description before running anything. Look for a clear explanation of which files it supplies and whether it expects the Steam game to be installed already. If an offer bundles the full game with a claimed translation, the bundled game’s distribution needs its own check. A language-support claim alone gives you no assurance about where that copy came from.",
+          "Online-Fix, SteamRIP, SteamUnlocked, crack and repack offers are unofficial distribution claims. Use the download guide for details about those offers and the official Steam download route. This keeps the base-game installation decision clear while you assess any claimed Thai add-on separately."
+        ]
+      },
+      {
+        "id": "start-with-the-unmodified-game-if-something-breaks",
+        "heading": "Start With the Unmodified Game if Something Breaks",
+        "intro": "If something goes wrong after you try a language mod, repeat the same action in the unmodified Steam game before blaming the translation. A problem that starts after you try a mod is not necessarily caused by it.",
+        "paragraphs": [
+          "If you need more detail on Windows, use the Player.log guide to locate and open the file. When checking the log, start with the time you noted for the problem."
+        ],
+        "bullets": [
+          "Write down the exact symptom, where it appeared, and what you did just before it happened. Copy any error message as it appeared on screen.",
+          "Repeat the same steps without the mod, keeping the other settings the same where possible. Compare what happens at the same point rather than stopping once the game launches.",
+          "If the same symptom occurs without the mod, troubleshoot it as something that also affects the base game. If it occurs only with the mod, check the listing for compatibility notes before testing again."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does Steam Workshop support mean the base game has a Thai language setting?",
+        "answer": "No. The Workshop feature and the base game’s language options are separate. For built-in Thai support, check the Languages table on the Steam store page and read the columns separately: Thai interface text, subtitles, and full audio are different kinds of support."
+      },
+      {
+        "question": "Does online co-op mean everyone will see the same translated text?",
+        "answer": "Steam lists online co-op as a base-game feature. That tells you friends can play together, but it does not tell you whether a particular add-on translates text for the host alone or for everyone. Check the item’s instructions before asking the whole group to install it."
+      },
+      {
+        "question": "Do I need a mod to progress through the game?",
+        "answer": "The standard game already has its own progression, with a daily quota and an end-of-shift review. The beginner guide explains that progression in the unmodified game. A listing that only describes translation should not be treated as a way to change quotas or unlock new content."
+      }
+    ],
+    "relatedSlugs": [
+      "how-to-play",
+      "log-file-location",
+      "multiplayer"
+    ],
+    "lastReviewed": "2026-11-30",
+    "keywords": [
+      "scam with your friends mod ไทย"
+    ]
   }
 ]

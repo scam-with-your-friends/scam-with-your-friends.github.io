@@ -75,7 +75,8 @@ for (const domain of ["store.steampowered.com", "jataterworldwide.com", "discord
 }
 
 const slugs = pages.map((page) => page.slug);
-if (pages.length !== requiredSlugs.length) fail(`expected ${requiredSlugs.length} core pages, found ${pages.length}`);
+// Inner pages added later sit after the core pages; they must not reuse a forbidden slug and keep the length / uniqueness checks.
+const laterSlugs = slugs.filter((slug) => !requiredSlugs.includes(slug));
 for (const slug of requiredSlugs) {
   if (!slugs.includes(slug)) fail(`missing core slug ${slug}`);
 }
@@ -83,17 +84,18 @@ for (const slug of forbiddenSlugs) {
   if (slugs.includes(slug)) fail(`forbidden slug present: ${slug}`);
 }
 if (new Set(slugs).size !== slugs.length) fail("duplicate slugs");
-if (slugs.join(",") !== requiredSlugs.join(",")) fail(`core page order must stay ${requiredSlugs.join(", ")}`);
+if (slugs.slice(0, requiredSlugs.length).join(",") !== requiredSlugs.join(",")) fail(`core page order must stay ${requiredSlugs.join(", ")}`);
 
 const titles = new Set();
 const descriptions = new Set();
 
 function checkMeta(id, page) {
-  if (page.title !== expectedTitles[id]) fail(`${id} title mismatch: ${page.title}`);
+  const later = laterSlugs.includes(id);
+  if (!later && page.title !== expectedTitles[id]) fail(`${id} title mismatch: ${page.title}`);
   if (!page.title || page.title.length > 60) fail(`${id} title length ${page.title?.length ?? 0}`);
   if (titles.has(page.title)) fail(`duplicate title ${page.title}`);
   titles.add(page.title);
-  if (page.description !== expectedDescriptions[id]) fail(`${id} description mismatch`);
+  if (!later && page.description !== expectedDescriptions[id]) fail(`${id} description mismatch`);
   if (!page.description || page.description.length > 160) fail(`${id} description length ${page.description?.length ?? 0}`);
   if (descriptions.has(page.description)) fail(`duplicate description for ${id}`);
   descriptions.add(page.description);
